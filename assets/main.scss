@@ -1,0 +1,86 @@
+---
+---
+
+@import "minima";
+
+// Minimalist custom overrides
+
+$content-width: 640px;
+
+.site-header {
+  border-top: none;
+  border-bottom: 1px solid var(--border-color-01);
+  padding: 1rem 0;
+}
+
+.site-title {
+  font-weight: 400;
+  letter-spacing: -0.5px;
+}
+
+.wrapper {
+  max-width: $content-width;
+}
+
+// Home page styling
+.home-intro h1 {
+  font-weight: 300;
+  letter-spacing: -1px;
+  margin-bottom: 0.25rem;
+}
+
+.lead {
+  font-size: 1.1rem;
+  color: var(--text-color-02);
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.quick-links,
+.contact {
+  margin-top: 2.5rem;
+}
+
+.quick-links h2,
+.contact h2 {
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-color-02);
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.quick-links li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color-01);
+}
+
+.quick-links li:last-child {
+  border-bottom: none;
+}
+
+// Portfolio styling
+.portfolio-section {
+  margin-bottom: 2.5rem;
+}
+
+// Subtle link styling
+a {
+  text-decoration-thickness: 1px;
+}
+
+// Clean post list
+.post-list > li {
+  margin-bottom: 1.5rem;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: var(--text-color-02);
+}

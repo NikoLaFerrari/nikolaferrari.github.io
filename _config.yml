@@ -1,0 +1,40 @@
+title: Jagan Koipallil
+tagline: Software Engineer at Microsoft
+description: >
+  Software Engineer at Microsoft working on Azure Cosmos DB.
+  M.Tech from IIT Madras (Institute Gold Medal). Passionate about
+  distributed systems, database internals, and machine learning.
+
+baseurl: ""
+url: "https://NikoLaFerrari.github.io"
+
+theme: minima
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+header_pages:
+  - portfolio.md
+  - blog/index.md
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+permalink: /:title/
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - LICENSE
+
+minima:
+  skin: auto
+  social_links:
+    - { platform: github, user_url: "https://github.com/NikoLaFerrari" }
+    - { platform: linkedin, user_url: "https://linkedin.com/in/jagankp" }
